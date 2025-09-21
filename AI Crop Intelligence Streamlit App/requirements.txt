@@ -1,0 +1,13 @@
+streamlit
+pandas
+numpy
+matplotlib
+plotly
+joblib
+tensorflow
+pydeck
+requests
+scikit-learn
+opencv-python
+pillow
+pyttsx3

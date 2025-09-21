@@ -1,0 +1,936 @@
+{
+  "Wheat": {
+    "category": "Cereal",
+    "botanical_name": "Triticum aestivum",
+    "family": "Poaceae",
+    "water_requirement": 4.5,
+    "growth_duration": 120,
+    "optimal_temperature": {
+      "min": 15,
+      "max": 25,
+      "optimal": 20
+    },
+    "rainfall_requirement": {
+      "min": 400,
+      "max": 800,
+      "optimal": 600
+    },
+    "soil_requirements": {
+      "ph_range": {
+        "min": 6.0,
+        "max": 7.5,
+        "optimal": 6.5
+      },
+      "soil_types": ["Alluvial", "Black Cotton", "Loamy"],
+      "drainage": "Well-drained",
+      "organic_matter": ">2.5%"
+    },
+    "nutrient_requirements": {
+      "nitrogen": 120,
+      "phosphorus": 60,
+      "potassium": 80,
+      "sulfur": 25,
+      "micronutrients": {
+        "iron": 5,
+        "zinc": 3,
+        "manganese": 2
+      }
+    },
+    "growth_stages": [
+      {
+        "name": "Germination",
+        "duration": 7,
+        "description": "Seed sprouting and emergence",
+        "activities": ["Seed treatment", "Sowing", "Light irrigation"],
+        "critical_factors": ["Soil moisture", "Temperature", "Seed quality"]
+      },
+      {
+        "name": "Tillering",
+        "duration": 35,
+        "description": "Development of tillers and root system",
+        "activities": ["First irrigation", "Weed control", "First nitrogen application"],
+        "critical_factors": ["Nitrogen availability", "Water management", "Weed control"]
+      },
+      {
+        "name": "Stem Elongation",
+        "duration": 30,
+        "description": "Rapid stem growth and node development",
+        "activities": ["Second nitrogen application", "Disease monitoring", "Irrigation"],
+        "critical_factors": ["Nitrogen management", "Disease control", "Water stress prevention"]
+      },
+      {
+        "name": "Booting",
+        "duration": 14,
+        "description": "Ear emergence and development",
+        "activities": ["Final nitrogen application", "Fungicide spray", "Water management"],
+        "critical_factors": ["Nutrient availability", "Disease prevention", "Water stress"]
+      },
+      {
+        "name": "Flowering",
+        "duration": 14,
+        "description": "Anthesis and pollination",
+        "activities": ["Water management", "Pest monitoring", "Weather monitoring"],
+        "critical_factors": ["Water availability", "Temperature", "Disease control"]
+      },
+      {
+        "name": "Grain Filling",
+        "duration": 35,
+        "description": "Grain development and maturation",
+        "activities": ["Irrigation management", "Harvest preparation", "Quality monitoring"],
+        "critical_factors": ["Water management", "Disease control", "Weather conditions"]
+      },
+      {
+        "name": "Maturity",
+        "duration": 7,
+        "description": "Grain ripening and harvest readiness",
+        "activities": ["Harvest timing", "Post-harvest handling", "Storage preparation"],
+        "critical_factors": ["Harvest timing", "Weather conditions", "Storage preparation"]
+      }
+    ],
+    "common_varieties": [
+      {
+        "name": "HD 2967",
+        "type": "High yielding",
+        "duration": 125,
+        "yield_potential": 5.5,
+        "special_features": ["Heat tolerance", "Late sowing"]
+      },
+      {
+        "name": "PBW 343",
+        "type": "High yielding",
+        "duration": 120,
+        "yield_potential": 6.0,
+        "special_features": ["High protein", "Disease resistant"]
+      }
+    ],
+    "major_diseases": ["Rust", "Powdery Mildew", "Leaf Spot", "Smut"],
+    "major_pests": ["Aphids", "Termites", "Cut worms", "Army worms"],
+    "harvesting": {
+      "maturity_indicators": ["Golden yellow color", "Hard grain texture", "Moisture content 20-25%"],
+      "harvesting_method": "Mechanical or manual",
+      "post_harvest": ["Threshing", "Winnowing", "Drying", "Storage"]
+    },
+    "economics": {
+      "input_cost_per_hectare": 45000,
+      "expected_yield": 4.5,
+      "market_price_range": {
+        "min": 25,
+        "max": 35,
+        "current": 30
+      },
+      "profit_margin": 65
+    }
+  },
+  "Rice": {
+    "category": "Cereal",
+    "botanical_name": "Oryza sativa",
+    "family": "Poaceae",
+    "water_requirement": 12.0,
+    "growth_duration": 130,
+    "optimal_temperature": {
+      "min": 20,
+      "max": 35,
+      "optimal": 28
+    },
+    "rainfall_requirement": {
+      "min": 1000,
+      "max": 2000,
+      "optimal": 1500
+    },
+    "soil_requirements": {
+      "ph_range": {
+        "min": 5.5,
+        "max": 7.0,
+        "optimal": 6.0
+      },
+      "soil_types": ["Alluvial", "Clay", "Clay Loam"],
+      "drainage": "Poor to moderate (for flooded rice)",
+      "organic_matter": ">3.0%"
+    },
+    "nutrient_requirements": {
+      "nitrogen": 150,
+      "phosphorus": 75,
+      "potassium": 120,
+      "sulfur": 30,
+      "micronutrients": {
+        "iron": 8,
+        "zinc": 5,
+        "manganese": 3
+      }
+    },
+    "growth_stages": [
+      {
+        "name": "Germination",
+        "duration": 10,
+        "description": "Seed sprouting in nursery",
+        "activities": ["Nursery preparation", "Seed treatment", "Sowing"],
+        "critical_factors": ["Water management", "Temperature", "Seed quality"]
+      },
+      {
+        "name": "Seedling",
+        "duration": 21,
+        "description": "Seedling growth in nursery",
+        "activities": ["Nursery management", "Fertilizer application", "Pest control"],
+        "critical_factors": ["Water level", "Nutrient management", "Disease control"]
+      },
+      {
+        "name": "Transplanting",
+        "duration": 7,
+        "description": "Transfer to main field",
+        "activities": ["Field preparation", "Transplanting", "Water management"],
+        "critical_factors": ["Field preparation", "Plant spacing", "Water depth"]
+      },
+      {
+        "name": "Tillering",
+        "duration": 35,
+        "description": "Tiller development and growth",
+        "activities": ["Water management", "Fertilizer application", "Weed control"],
+        "critical_factors": ["Water depth", "Nitrogen management", "Weed control"]
+      },
+      {
+        "name": "Panicle Initiation",
+        "duration": 14,
+        "description": "Panicle development begins",
+        "activities": ["Water management", "Fertilizer application", "Disease monitoring"],
+        "critical_factors": ["Water stress prevention", "Nutrient availability", "Disease control"]
+      },
+      {
+        "name": "Flowering",
+        "duration": 14,
+        "description": "Panicle emergence and flowering",
+        "activities": ["Water management", "Pest monitoring", "Weather protection"],
+        "critical_factors": ["Water availability", "Temperature", "Pollination"]
+      },
+      {
+        "name": "Grain Filling",
+        "duration": 35,
+        "description": "Grain development and ripening",
+        "activities": ["Water management", "Disease control", "Harvest preparation"],
+        "critical_factors": ["Water management", "Disease prevention", "Weather monitoring"]
+      }
+    ],
+    "common_varieties": [
+      {
+        "name": "Pusa Basmati 1121",
+        "type": "Aromatic",
+        "duration": 135,
+        "yield_potential": 5.0,
+        "special_features": ["Long grain", "Export quality", "Aromatic"]
+      },
+      {
+        "name": "IR64",
+        "type": "High yielding",
+        "duration": 120,
+        "yield_potential": 7.0,
+        "special_features": ["High yield", "Disease resistant", "Short duration"]
+      }
+    ],
+    "major_diseases": ["Blast", "Bacterial Blight", "Brown Spot", "Sheath Blight"],
+    "major_pests": ["Stem Borer", "Brown Plant Hopper", "Leaf Folder", "Gall Midge"],
+    "harvesting": {
+      "maturity_indicators": ["Golden yellow panicles", "Hard grains", "Moisture content 20-22%"],
+      "harvesting_method": "Manual or mechanical",
+      "post_harvest": ["Threshing", "Drying", "Milling", "Storage"]
+    },
+    "economics": {
+      "input_cost_per_hectare": 55000,
+      "expected_yield": 6.0,
+      "market_price_range": {
+        "min": 28,
+        "max": 40,
+        "current": 32
+      },
+      "profit_margin": 70
+    }
+  },
+  "Cotton": {
+    "category": "Cash Crop",
+    "botanical_name": "Gossypium hirsutum",
+    "family": "Malvaceae",
+    "water_requirement": 8.0,
+    "growth_duration": 180,
+    "optimal_temperature": {
+      "min": 25,
+      "max": 35,
+      "optimal": 30
+    },
+    "rainfall_requirement": {
+      "min": 600,
+      "max": 1200,
+      "optimal": 800
+    },
+    "soil_requirements": {
+      "ph_range": {
+        "min": 6.0,
+        "max": 8.0,
+        "optimal": 7.0
+      },
+      "soil_types": ["Black Cotton", "Alluvial", "Sandy Loam"],
+      "drainage": "Well-drained",
+      "organic_matter": ">2.0%"
+    },
+    "nutrient_requirements": {
+      "nitrogen": 150,
+      "phosphorus": 75,
+      "potassium": 150,
+      "sulfur": 40,
+      "micronutrients": {
+        "iron": 10,
+        "zinc": 8,
+        "boron": 2
+      }
+    },
+    "growth_stages": [
+      {
+        "name": "Germination",
+        "duration": 10,
+        "description": "Seed sprouting and emergence",
+        "activities": ["Field preparation", "Sowing", "Pre-emergence spray"],
+        "critical_factors": ["Soil temperature", "Moisture", "Seed quality"]
+      },
+      {
+        "name": "Seedling",
+        "duration": 25,
+        "description": "Establishment and early growth",
+        "activities": ["Thinning", "Gap filling", "First irrigation"],
+        "critical_factors": ["Plant population", "Water management", "Pest control"]
+      },
+      {
+        "name": "Squaring",
+        "duration": 45,
+        "description": "Square (flower bud) formation",
+        "activities": ["Fertilizer application", "Pest monitoring", "Water management"],
+        "critical_factors": ["Nutrient management", "Pest control", "Water stress"]
+      },
+      {
+        "name": "Flowering",
+        "duration": 50,
+        "description": "Flower opening and boll formation",
+        "activities": ["Pest control", "Water management", "Growth regulators"],
+        "critical_factors": ["Pollination", "Pest management", "Weather conditions"]
+      },
+      {
+        "name": "Boll Development",
+        "duration": 45,
+        "description": "Boll filling and fiber development",
+        "activities": ["Water management", "Disease control", "Harvest preparation"],
+        "critical_factors": ["Water availability", "Disease prevention", "Quality maintenance"]
+      },
+      {
+        "name": "Maturity",
+        "duration": 30,
+        "description": "Boll opening and harvest",
+        "activities": ["Harvesting", "Ginning", "Storage"],
+        "critical_factors": ["Harvest timing", "Quality preservation", "Weather protection"]
+      }
+    ],
+    "common_varieties": [
+      {
+        "name": "Bt Cotton RCH 134",
+        "type": "Genetically modified",
+        "duration": 170,
+        "yield_potential": 25,
+        "special_features": ["Bollworm resistant", "High yield", "Good fiber quality"]
+      },
+      {
+        "name": "Suraj",
+        "type": "Hybrid",
+        "duration": 175,
+        "yield_potential": 20,
+        "special_features": ["Heat tolerant", "Good fiber strength", "Disease resistant"]
+      }
+    ],
+    "major_diseases": ["Wilt", "Leaf Spot", "Bacterial Blight", "Root Rot"],
+    "major_pests": ["Bollworm", "Aphids", "Whitefly", "Thrips"],
+    "harvesting": {
+      "maturity_indicators": ["Boll opening", "White fluffy cotton", "Easy picking"],
+      "harvesting_method": "Manual picking (multiple harvests)",
+      "post_harvest": ["Ginning", "Baling", "Storage"]
+    },
+    "economics": {
+      "input_cost_per_hectare": 75000,
+      "expected_yield": 2.5,
+      "market_price_range": {
+        "min": 70,
+        "max": 90,
+        "current": 80
+      },
+      "profit_margin": 62
+    }
+  },
+  "Tomato": {
+    "category": "Vegetable",
+    "botanical_name": "Solanum lycopersicum",
+    "family": "Solanaceae",
+    "water_requirement": 6.5,
+    "growth_duration": 90,
+    "optimal_temperature": {
+      "min": 18,
+      "max": 30,
+      "optimal": 24
+    },
+    "rainfall_requirement": {
+      "min": 400,
+      "max": 800,
+      "optimal": 600
+    },
+    "soil_requirements": {
+      "ph_range": {
+        "min": 6.0,
+        "max": 7.0,
+        "optimal": 6.5
+      },
+      "soil_types": ["Loamy", "Sandy Loam", "Clay Loam"],
+      "drainage": "Well-drained",
+      "organic_matter": ">3.0%"
+    },
+    "nutrient_requirements": {
+      "nitrogen": 200,
+      "phosphorus": 100,
+      "potassium": 250,
+      "calcium": 150,
+      "micronutrients": {
+        "iron": 15,
+        "zinc": 10,
+        "boron": 3
+      }
+    },
+    "growth_stages": [
+      {
+        "name": "Seed Germination",
+        "duration": 7,
+        "description": "Germination in nursery",
+        "activities": ["Seed treatment", "Nursery sowing", "Temperature control"],
+        "critical_factors": ["Temperature", "Moisture", "Light"]
+      },
+      {
+        "name": "Seedling",
+        "duration": 21,
+        "description": "Seedling development in nursery",
+        "activities": ["Nursery care", "Hardening", "Transplant preparation"],
+        "critical_factors": ["Nutrition", "Disease prevention", "Hardening"]
+      },
+      {
+        "name": "Transplanting",
+        "duration": 7,
+        "description": "Transfer to main field",
+        "activities": ["Field preparation", "Transplanting", "Initial care"],
+        "critical_factors": ["Transplant shock", "Water management", "Establishment"]
+      },
+      {
+        "name": "Vegetative Growth",
+        "duration": 21,
+        "description": "Rapid vegetative growth",
+        "activities": ["Staking", "Pruning", "Fertilizer application"],
+        "critical_factors": ["Plant support", "Nutrition", "Pest control"]
+      },
+      {
+        "name": "Flowering",
+        "duration": 14,
+        "description": "Flower initiation and development",
+        "activities": ["Pollination support", "Calcium application", "Water management"],
+        "critical_factors": ["Pollination", "Calcium nutrition", "Water stress"]
+      },
+      {
+        "name": "Fruit Development",
+        "duration": 35,
+        "description": "Fruit set and development",
+        "activities": ["Fruit thinning", "Support systems", "Disease control"],
+        "critical_factors": ["Fruit load", "Disease management", "Quality maintenance"]
+      },
+      {
+        "name": "Harvesting",
+        "duration": 45,
+        "description": "Multiple harvests",
+        "activities": ["Regular harvesting", "Post-harvest handling", "Marketing"],
+        "critical_factors": ["Harvest timing", "Handling", "Storage"]
+      }
+    ],
+    "common_varieties": [
+      {
+        "name": "Pusa Ruby",
+        "type": "Determinate",
+        "duration": 85,
+        "yield_potential": 45,
+        "special_features": ["Processing variety", "Uniform ripening", "Disease resistant"]
+      },
+      {
+        "name": "Arka Rakshak",
+        "type": "Indeterminate",
+        "duration": 95,
+        "yield_potential": 60,
+        "special_features": ["Bacterial wilt tolerant", "High yield", "Long harvesting"]
+      }
+    ],
+    "major_diseases": ["Late Blight", "Early Blight", "Bacterial Wilt", "Mosaic Virus"],
+    "major_pests": ["Fruit Borer", "Whitefly", "Aphids", "Leaf Miner"],
+    "harvesting": {
+      "maturity_indicators": ["Color break stage", "Firm texture", "Size development"],
+      "harvesting_method": "Hand picking at different maturity stages",
+      "post_harvest": ["Grading", "Packaging", "Cold storage", "Marketing"]
+    },
+    "economics": {
+      "input_cost_per_hectare": 80000,
+      "expected_yield": 40,
+      "market_price_range": {
+        "min": 8,
+        "max": 15,
+        "current": 12
+      },
+      "profit_margin": 75
+    }
+  },
+  "Soybean": {
+    "category": "Oilseed",
+    "botanical_name": "Glycine max",
+    "family": "Fabaceae",
+    "water_requirement": 5.5,
+    "growth_duration": 100,
+    "optimal_temperature": {
+      "min": 20,
+      "max": 30,
+      "optimal": 25
+    },
+    "rainfall_requirement": {
+      "min": 600,
+      "max": 1000,
+      "optimal": 750
+    },
+    "soil_requirements": {
+      "ph_range": {
+        "min": 6.0,
+        "max": 7.5,
+        "optimal": 6.5
+      },
+      "soil_types": ["Black Cotton", "Red Laterite", "Alluvial"],
+      "drainage": "Well-drained",
+      "organic_matter": ">2.5%"
+    },
+    "nutrient_requirements": {
+      "nitrogen": 50,
+      "phosphorus": 80,
+      "potassium": 100,
+      "sulfur": 30,
+      "micronutrients": {
+        "molybdenum": 1,
+        "iron": 8,
+        "zinc": 5
+      }
+    },
+    "growth_stages": [
+      {
+        "name": "Germination",
+        "duration": 7,
+        "description": "Seed germination and emergence",
+        "activities": ["Seed treatment", "Inoculation", "Sowing"],
+        "critical_factors": ["Soil moisture", "Temperature", "Seed quality"]
+      },
+      {
+        "name": "Seedling",
+        "duration": 14,
+        "description": "Cotyledon and first trifoliate leaf",
+        "activities": ["Thinning", "Weed control", "First irrigation"],
+        "critical_factors": ["Plant population", "Weed management", "Water stress"]
+      },
+      {
+        "name": "Vegetative",
+        "duration": 35,
+        "description": "Rapid vegetative growth",
+        "activities": ["Fertilizer application", "Pest monitoring", "Water management"],
+        "critical_factors": ["Nutrition", "Pest control", "Nodulation"]
+      },
+      {
+        "name": "Flowering",
+        "duration": 21,
+        "description": "Flower initiation and pod formation",
+        "activities": ["Water management", "Disease control", "Pollination support"],
+        "critical_factors": ["Water availability", "Disease prevention", "Pollination"]
+      },
+      {
+        "name": "Pod Filling",
+        "duration": 28,
+        "description": "Seed development in pods",
+        "activities": ["Water management", "Nutrient monitoring", "Pest control"],
+        "critical_factors": ["Water stress", "Nutrition", "Pod damage prevention"]
+      },
+      {
+        "name": "Maturity",
+        "duration": 14,
+        "description": "Pod and seed maturation",
+        "activities": ["Harvest timing", "Moisture monitoring", "Storage preparation"],
+        "critical_factors": ["Harvest timing", "Moisture content", "Shattering prevention"]
+      }
+    ],
+    "common_varieties": [
+      {
+        "name": "JS 335",
+        "type": "High yielding",
+        "duration": 95,
+        "yield_potential": 3.2,
+        "special_features": ["High protein", "Disease resistant", "Wide adaptability"]
+      },
+      {
+        "name": "MAUS 712",
+        "type": "High yielding",
+        "duration": 105,
+        "yield_potential": 3.5,
+        "special_features": ["High oil content", "Determinate", "Machine harvestable"]
+      }
+    ],
+    "major_diseases": ["Rust", "Bacterial Pustule", "Mosaic Virus", "Root Rot"],
+    "major_pests": ["Pod Borer", "Stem Fly", "Aphids", "Whitefly"],
+    "harvesting": {
+      "maturity_indicators": ["Brown pods", "Rattling seeds", "Moisture 15-18%"],
+      "harvesting_method": "Mechanical or manual",
+      "post_harvest": ["Threshing", "Cleaning", "Drying", "Storage"]
+    },
+    "economics": {
+      "input_cost_per_hectare": 40000,
+      "expected_yield": 2.8,
+      "market_price_range": {
+        "min": 45,
+        "max": 60,
+        "current": 52
+      },
+      "profit_margin": 68
+    }
+  },
+  "Sugarcane": {
+    "category": "Cash Crop",
+    "botanical_name": "Saccharum officinarum",
+    "family": "Poaceae",
+    "water_requirement": 15.0,
+    "growth_duration": 365,
+    "optimal_temperature": {
+      "min": 20,
+      "max": 35,
+      "optimal": 28
+    },
+    "rainfall_requirement": {
+      "min": 1000,
+      "max": 1500,
+      "optimal": 1250
+    },
+    "soil_requirements": {
+      "ph_range": {
+        "min": 6.0,
+        "max": 8.0,
+        "optimal": 7.0
+      },
+      "soil_types": ["Alluvial", "Black Cotton", "Red Laterite"],
+      "drainage": "Well-drained but moisture retentive",
+      "organic_matter": ">3.5%"
+    },
+    "nutrient_requirements": {
+      "nitrogen": 300,
+      "phosphorus": 150,
+      "potassium": 200,
+      "sulfur": 50,
+      "micronutrients": {
+        "iron": 20,
+        "zinc": 15,
+        "manganese": 10
+      }
+    },
+    "growth_stages": [
+      {
+        "name": "Planting",
+        "duration": 30,
+        "description": "Sett planting and establishment",
+        "activities": ["Field preparation", "Sett treatment", "Planting"],
+        "critical_factors": ["Sett quality", "Planting depth", "Moisture"]
+      },
+      {
+        "name": "Germination",
+        "duration": 45,
+        "description": "Shoot emergence and establishment",
+        "activities": ["Gap filling", "Irrigation", "Fertilizer application"],
+        "critical_factors": ["Soil moisture", "Temperature", "Nutrition"]
+      },
+      {
+        "name": "Tillering",
+        "duration": 90,
+        "description": "Multiple shoot formation",
+        "activities": ["Fertilizer application", "Weed control", "Irrigation"],
+        "critical_factors": ["Nutrition", "Weed management", "Water management"]
+      },
+      {
+        "name": "Grand Growth",
+        "duration": 120,
+        "description": "Rapid cane elongation",
+        "activities": ["Regular irrigation", "Pest control", "Earthing up"],
+        "critical_factors": ["Water availability", "Pest management", "Nutrition"]
+      },
+      {
+        "name": "Maturation",
+        "duration": 80,
+        "description": "Sugar accumulation and ripening",
+        "activities": ["Water stress management", "Harvest preparation", "Quality monitoring"],
+        "critical_factors": ["Water management", "Sugar content", "Harvest timing"]
+      }
+    ],
+    "common_varieties": [
+      {
+        "name": "Co 86032",
+        "type": "High sugar",
+        "duration": 365,
+        "yield_potential": 100,
+        "special_features": ["High sugar recovery", "Disease resistant", "Early maturing"]
+      },
+      {
+        "name": "CoM 265",
+        "type": "High yielding",
+        "duration": 375,
+        "yield_potential": 120,
+        "special_features": ["High tonnage", "Red rot resistant", "Good ratoon"]
+      }
+    ],
+    "major_diseases": ["Red Rot", "Wilt", "Smut", "Ring Spot"],
+    "major_pests": ["Stem Borer", "White Grub", "Scale Insects", "Termites"],
+    "harvesting": {
+      "maturity_indicators": ["Sugar content >18%", "Dry matter >50%", "Golden color"],
+      "harvesting_method": "Manual cutting or mechanical harvester",
+      "post_harvest": ["Transportation", "Crushing", "Sugar extraction"]
+    },
+    "economics": {
+      "input_cost_per_hectare": 120000,
+      "expected_yield": 80,
+      "market_price_range": {
+        "min": 3.5,
+        "max": 4.5,
+        "current": 4.0
+      },
+      "profit_margin": 60
+    }
+  },
+  "Potato": {
+    "category": "Vegetable",
+    "botanical_name": "Solanum tuberosum",
+    "family": "Solanaceae",
+    "water_requirement": 5.0,
+    "growth_duration": 90,
+    "optimal_temperature": {
+      "min": 15,
+      "max": 25,
+      "optimal": 18
+    },
+    "rainfall_requirement": {
+      "min": 500,
+      "max": 800,
+      "optimal": 650
+    },
+    "soil_requirements": {
+      "ph_range": {
+        "min": 5.5,
+        "max": 7.0,
+        "optimal": 6.0
+      },
+      "soil_types": ["Sandy Loam", "Loamy", "Well-drained soils"],
+      "drainage": "Well-drained",
+      "organic_matter": ">3.0%"
+    },
+    "nutrient_requirements": {
+      "nitrogen": 180,
+      "phosphorus": 90,
+      "potassium": 200,
+      "sulfur": 35,
+      "micronutrients": {
+        "iron": 12,
+        "zinc": 8,
+        "boron": 2
+      }
+    },
+    "growth_stages": [
+      {
+        "name": "Planting",
+        "duration": 7,
+        "description": "Seed tuber planting",
+        "activities": ["Seed treatment", "Field preparation", "Planting"],
+        "critical_factors": ["Seed quality", "Planting depth", "Soil preparation"]
+      },
+      {
+        "name": "Sprouting",
+        "duration": 14,
+        "description": "Sprout emergence",
+        "activities": ["Irrigation", "Pest monitoring", "Gap filling"],
+        "critical_factors": ["Soil moisture", "Temperature", "Pest control"]
+      },
+      {
+        "name": "Vegetative Growth",
+        "duration": 35,
+        "description": "Foliage development",
+        "activities": ["Fertilizer application", "Earthing up", "Weed control"],
+        "critical_factors": ["Nutrition", "Earthing up", "Disease prevention"]
+      },
+      {
+        "name": "Tuber Initiation",
+        "duration": 14,
+        "description": "Tuber formation begins",
+        "activities": ["Water management", "Fertilizer application", "Disease control"],
+        "critical_factors": ["Water availability", "Nutrition", "Disease management"]
+      },
+      {
+        "name": "Tuber Bulking",
+        "duration": 28,
+        "description": "Rapid tuber growth",
+        "activities": ["Irrigation management", "Pest control", "Quality monitoring"],
+        "critical_factors": ["Water management", "Pest control", "Nutrition"]
+      },
+      {
+        "name": "Maturation",
+        "duration": 14,
+        "description": "Tuber maturation and skin set",
+        "activities": ["Harvest preparation", "Haulm cutting", "Curing"],
+        "critical_factors": ["Harvest timing", "Skin set", "Storage preparation"]
+      }
+    ],
+    "common_varieties": [
+      {
+        "name": "Kufri Jyoti",
+        "type": "Table purpose",
+        "duration": 85,
+        "yield_potential": 35,
+        "special_features": ["Good cooking quality", "Disease resistant", "Short duration"]
+      },
+      {
+        "name": "Kufri Badshah",
+        "type": "Processing",
+        "duration": 100,
+        "yield_potential": 45,
+        "special_features": ["High dry matter", "Processing quality", "Late blight tolerant"]
+      }
+    ],
+    "major_diseases": ["Late Blight", "Early Blight", "Black Scurf", "Bacterial Wilt"],
+    "major_pests": ["Potato Tuber Moth", "Aphids", "Cut worms", "White Grub"],
+    "harvesting": {
+      "maturity_indicators": ["Yellowing of foliage", "Skin set on tubers", "Proper size"],
+      "harvesting_method": "Manual or mechanical digging",
+      "post_harvest": ["Curing", "Grading", "Storage", "Marketing"]
+    },
+    "economics": {
+      "input_cost_per_hectare": 70000,
+      "expected_yield": 30,
+      "market_price_range": {
+        "min": 15,
+        "max": 25,
+        "current": 20
+      },
+      "profit_margin": 65
+    }
+  },
+  "Corn": {
+    "category": "Cereal",
+    "botanical_name": "Zea mays",
+    "family": "Poaceae",
+    "water_requirement": 6.0,
+    "growth_duration": 110,
+    "optimal_temperature": {
+      "min": 20,
+      "max": 30,
+      "optimal": 25
+    },
+    "rainfall_requirement": {
+      "min": 600,
+      "max": 1000,
+      "optimal": 750
+    },
+    "soil_requirements": {
+      "ph_range": {
+        "min": 6.0,
+        "max": 7.5,
+        "optimal": 6.5
+      },
+      "soil_types": ["Alluvial", "Black Cotton", "Red Laterite"],
+      "drainage": "Well-drained",
+      "organic_matter": ">2.5%"
+    },
+    "nutrient_requirements": {
+      "nitrogen": 200,
+      "phosphorus": 80,
+      "potassium": 100,
+      "sulfur": 25,
+      "micronutrients": {
+        "zinc": 8,
+        "iron": 10,
+        "manganese": 5
+      }
+    },
+    "growth_stages": [
+      {
+        "name": "Germination",
+        "duration": 7,
+        "description": "Seed germination and emergence",
+        "activities": ["Seed treatment", "Sowing", "Light irrigation"],
+        "critical_factors": ["Soil moisture", "Temperature", "Seed depth"]
+      },
+      {
+        "name": "Seedling",
+        "duration": 21,
+        "description": "Early vegetative growth",
+        "activities": ["Thinning", "Weed control", "First fertilizer"],
+        "critical_factors": ["Plant population", "Weed management", "Nutrition"]
+      },
+      {
+        "name": "Vegetative",
+        "duration": 42,
+        "description": "Rapid vegetative growth",
+        "activities": ["Side dressing", "Pest monitoring", "Water management"],
+        "critical_factors": ["Nitrogen supply", "Water availability", "Pest control"]
+      },
+      {
+        "name": "Tasseling",
+        "duration": 14,
+        "description": "Tassel emergence and pollination",
+        "activities": ["Water management", "Pest control", "Pollination support"],
+        "critical_factors": ["Water stress", "Pollination", "Weather conditions"]
+      },
+      {
+        "name": "Grain Filling",
+        "duration": 35,
+        "description": "Kernel development",
+        "activities": ["Water management", "Disease control", "Quality monitoring"],
+        "critical_factors": ["Water availability", "Disease prevention", "Nutrition"]
+      },
+      {
+        "name": "Maturity",
+        "duration": 14,
+        "description": "Physiological maturity",
+        "activities": ["Harvest timing", "Moisture testing", "Storage preparation"],
+        "critical_factors": ["Harvest timing", "Moisture content", "Drying"]
+      }
+    ],
+    "common_varieties": [
+      {
+        "name": "Ganga 5",
+        "type": "Composite",
+        "duration": 105,
+        "yield_potential": 6.5,
+        "special_features": ["Drought tolerant", "Good fodder", "Open pollinated"]
+      },
+      {
+        "name": "HQPM 1",
+        "type": "Quality protein",
+        "duration": 110,
+        "yield_potential": 7.0,
+        "special_features": ["High protein", "Good amino acid profile", "Nutritious"]
+      }
+    ],
+    "major_diseases": ["Leaf Blight", "Rust", "Downy Mildew", "Stalk Rot"],
+    "major_pests": ["Stem Borer", "Fall Army Worm", "Aphids", "Shoot Fly"],
+    "harvesting": {
+      "maturity_indicators": ["Black layer formation", "Moisture 20-25%", "Dry husks"],
+      "harvesting_method": "Manual or mechanical",
+      "post_harvest": ["Shelling", "Drying", "Storage", "Marketing"]
+    },
+    "economics": {
+      "input_cost_per_hectare": 50000,
+      "expected_yield": 6.0,
+      "market_price_range": {
+        "min": 18,
+        "max": 25,
+        "current": 22
+      },
+      "profit_margin": 62
+    }
+  }
+}

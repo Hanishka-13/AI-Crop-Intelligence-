@@ -1,0 +1,581 @@
+{
+  "Leaf Spot": {
+    "description": "Fungal infection causing circular spots on leaves. Common in humid conditions with poor air circulation.",
+    "symptoms": [
+      "Circular brown or black spots on leaves",
+      "Yellow halos around spots",
+      "Premature leaf drop",
+      "Reduced photosynthesis"
+    ],
+    "causes": [
+      "High humidity",
+      "Poor air circulation",
+      "Overhead watering",
+      "Dense plant spacing"
+    ],
+    "organic": [
+      {
+        "name": "Neem Oil Spray",
+        "active_ingredient": "Azadirachtin",
+        "method": "Mix 2 tbsp neem oil + 1 tsp liquid soap in 1 gallon water",
+        "application": "Spray on affected areas during early morning or evening",
+        "frequency": "Every 7-10 days until symptoms improve",
+        "effectiveness": "85%",
+        "cost_per_acre": 800
+      },
+      {
+        "name": "Baking Soda Solution",
+        "active_ingredient": "Sodium bicarbonate",
+        "method": "Mix 1 tsp baking soda + 1 tsp liquid soap in 1 quart water",
+        "application": "Spray thoroughly on leaves until solution drips off",
+        "frequency": "Weekly application",
+        "effectiveness": "75%",
+        "cost_per_acre": 200
+      },
+      {
+        "name": "Copper Soap Fungicide",
+        "active_ingredient": "Copper sulfate",
+        "method": "Dilute as per manufacturer instructions",
+        "application": "Apply as foliar spray during dry weather",
+        "frequency": "Bi-weekly application",
+        "effectiveness": "90%",
+        "cost_per_acre": 1200
+      }
+    ],
+    "chemical": [
+      {
+        "name": "Mancozeb Fungicide",
+        "active_ingredient": "Mancozeb 75% WP",
+        "dosage": "2-3 g/L water",
+        "application": "Foliar spray covering all plant parts thoroughly",
+        "frequency": "Every 10-14 days",
+        "safety_period": "14 days before harvest",
+        "effectiveness": "95%",
+        "cost_per_acre": 1500
+      },
+      {
+        "name": "Chlorothalonil",
+        "active_ingredient": "Chlorothalonil 75% WP",
+        "dosage": "2 g/L water",
+        "application": "Spray at first sign of disease symptoms",
+        "frequency": "Every 7-10 days",
+        "safety_period": "21 days before harvest",
+        "effectiveness": "92%",
+        "cost_per_acre": 1800
+      }
+    ],
+    "prevention": [
+      "Remove fallen leaves and debris regularly",
+      "Ensure proper plant spacing for air circulation",
+      "Water at soil level to avoid wetting leaves",
+      "Apply organic mulch to prevent soil splash",
+      "Practice crop rotation annually",
+      "Choose resistant varieties when available"
+    ],
+    "environmental_conditions": {
+      "favorable_temp": "20-30°C",
+      "favorable_humidity": ">80%",
+      "favorable_conditions": "Wet leaves for 6+ hours"
+    }
+  },
+  "Bacterial Blight": {
+    "description": "Bacterial infection causing water-soaked lesions. Spreads rapidly in warm, wet conditions.",
+    "symptoms": [
+      "Water-soaked lesions on leaves",
+      "Yellow halos around lesions",
+      "Wilting of affected parts",
+      "Black streaks on stems"
+    ],
+    "causes": [
+      "High humidity and temperature",
+      "Overhead irrigation",
+      "Mechanical injuries",
+      "Infected seeds or tools"
+    ],
+    "organic": [
+      {
+        "name": "Copper Hydroxide",
+        "active_ingredient": "Copper hydroxide",
+        "method": "Mix according to label instructions",
+        "application": "Apply during dry weather conditions",
+        "frequency": "Every 7-10 days",
+        "effectiveness": "80%",
+        "cost_per_acre": 1000
+      },
+      {
+        "name": "Streptomycin Sulfate",
+        "active_ingredient": "Streptomycin sulfate",
+        "method": "100-200 ppm solution",
+        "application": "Spray during cool, dry periods",
+        "frequency": "Every 5-7 days",
+        "effectiveness": "88%",
+        "cost_per_acre": 2000
+      }
+    ],
+    "chemical": [
+      {
+        "name": "Copper Oxychloride",
+        "active_ingredient": "Copper oxychloride 50% WP",
+        "dosage": "3 g/L water",
+        "application": "Thorough coverage of plant surface",
+        "frequency": "Weekly during disease period",
+        "safety_period": "7 days before harvest",
+        "effectiveness": "90%",
+        "cost_per_acre": 1200
+      },
+      {
+        "name": "Kasugamycin",
+        "active_ingredient": "Kasugamycin 3% SL",
+        "dosage": "2 ml/L water",
+        "application": "Spray during early stages of infection",
+        "frequency": "Every 10 days",
+        "safety_period": "14 days before harvest",
+        "effectiveness": "85%",
+        "cost_per_acre": 2500
+      }
+    ],
+    "prevention": [
+      "Use certified disease-free seeds",
+      "Sterilize tools and equipment",
+      "Avoid working in wet fields",
+      "Improve field drainage",
+      "Remove and destroy infected plants",
+      "Practice crop rotation with non-host crops"
+    ],
+    "environmental_conditions": {
+      "favorable_temp": "25-30°C",
+      "favorable_humidity": ">85%",
+      "favorable_conditions": "High moisture and warm temperature"
+    }
+  },
+  "Powdery Mildew": {
+    "description": "Fungal disease causing white powdery coating on leaves. Thrives in warm, dry conditions with high humidity at night.",
+    "symptoms": [
+      "White powdery coating on leaves",
+      "Yellowing of affected leaves",
+      "Stunted growth",
+      "Distorted leaves and shoots"
+    ],
+    "causes": [
+      "High humidity at night",
+      "Warm days and cool nights",
+      "Poor air circulation",
+      "Overhead watering"
+    ],
+    "organic": [
+      {
+        "name": "Milk Spray",
+        "active_ingredient": "Lactoferrin and other proteins",
+        "method": "Mix 1 part milk with 10 parts water",
+        "application": "Spray on affected plants weekly",
+        "frequency": "Weekly during growing season",
+        "effectiveness": "70%",
+        "cost_per_acre": 300
+      },
+      {
+        "name": "Potassium Bicarbonate",
+        "active_ingredient": "Potassium bicarbonate",
+        "method": "Mix 1 tbsp per quart of water + liquid soap",
+        "application": "Spray during early morning",
+        "frequency": "Every 7-10 days",
+        "effectiveness": "82%",
+        "cost_per_acre": 600
+      }
+    ],
+    "chemical": [
+      {
+        "name": "Sulfur Fungicide",
+        "active_ingredient": "Sulfur 80% WP",
+        "dosage": "2-3 g/L water",
+        "application": "Apply when temperature is below 30°C",
+        "frequency": "Every 10-14 days",
+        "safety_period": "7 days before harvest",
+        "effectiveness": "88%",
+        "cost_per_acre": 800
+      },
+      {
+        "name": "Triadimefon",
+        "active_ingredient": "Triadimefon 25% WP",
+        "dosage": "1 g/L water",
+        "application": "Preventive application before disease onset",
+        "frequency": "Every 15-20 days",
+        "safety_period": "21 days before harvest",
+        "effectiveness": "93%",
+        "cost_per_acre": 2200
+      }
+    ],
+    "prevention": [
+      "Ensure proper air circulation",
+      "Avoid overhead watering",
+      "Plant in full sun locations",
+      "Space plants adequately",
+      "Remove infected plant debris",
+      "Choose resistant varieties"
+    ],
+    "environmental_conditions": {
+      "favorable_temp": "20-25°C",
+      "favorable_humidity": "40-70%",
+      "favorable_conditions": "Warm days with cool, humid nights"
+    }
+  },
+  "Rust": {
+    "description": "Fungal disease causing orange to reddish-brown pustules on leaves. Spreads through wind-borne spores.",
+    "symptoms": [
+      "Orange to reddish-brown pustules",
+      "Yellow spots on upper leaf surface",
+      "Premature leaf drop",
+      "Reduced plant vigor"
+    ],
+    "causes": [
+      "High humidity",
+      "Moderate temperatures",
+      "Wind-dispersed spores",
+      "Wet leaf surfaces"
+    ],
+    "organic": [
+      {
+        "name": "Bordeaux Mixture",
+        "active_ingredient": "Copper sulfate + lime",
+        "method": "Mix copper sulfate and lime in equal parts",
+        "application": "Apply during dry weather",
+        "frequency": "Every 14-21 days",
+        "effectiveness": "85%",
+        "cost_per_acre": 1000
+      }
+    ],
+    "chemical": [
+      {
+        "name": "Propiconazole",
+        "active_ingredient": "Propiconazole 25% EC",
+        "dosage": "1 ml/L water",
+        "application": "Apply at first sign of infection",
+        "frequency": "Every 15-20 days",
+        "safety_period": "28 days before harvest",
+        "effectiveness": "92%",
+        "cost_per_acre": 2000
+      }
+    ],
+    "prevention": [
+      "Remove alternate host plants",
+      "Ensure good air circulation",
+      "Avoid overhead irrigation",
+      "Practice crop rotation",
+      "Use resistant varieties"
+    ],
+    "environmental_conditions": {
+      "favorable_temp": "18-25°C",
+      "favorable_humidity": ">70%",
+      "favorable_conditions": "Wet leaves for 4+ hours"
+    }
+  },
+  "Mosaic Virus": {
+    "description": "Viral infection causing mottled yellow and green patterns on leaves. Transmitted by insects or mechanical contact.",
+    "symptoms": [
+      "Mottled yellow and green leaf patterns",
+      "Stunted plant growth",
+      "Distorted leaves",
+      "Reduced fruit production"
+    ],
+    "causes": [
+      "Insect vectors (aphids, whiteflies)",
+      "Mechanical transmission",
+      "Infected seeds",
+      "Contaminated tools"
+    ],
+    "organic": [
+      {
+        "name": "Neem Oil",
+        "active_ingredient": "Azadirachtin",
+        "method": "Apply to control insect vectors",
+        "application": "Spray on plants and surrounding area",
+        "frequency": "Every 7-10 days",
+        "effectiveness": "60% (vector control)",
+        "cost_per_acre": 800
+      },
+      {
+        "name": "Reflective Mulch",
+        "active_ingredient": "Physical barrier",
+        "method": "Install silver reflective mulch",
+        "application": "Place around plants",
+        "frequency": "One-time installation",
+        "effectiveness": "70% (prevention)",
+        "cost_per_acre": 3000
+      }
+    ],
+    "chemical": [
+      {
+        "name": "Imidacloprid",
+        "active_ingredient": "Imidacloprid 17.8% SL",
+        "dosage": "0.5 ml/L water",
+        "application": "Spray to control insect vectors",
+        "frequency": "Every 15-20 days",
+        "safety_period": "21 days before harvest",
+        "effectiveness": "80% (vector control)",
+        "cost_per_acre": 1500
+      }
+    ],
+    "prevention": [
+      "Use virus-free seeds and plants",
+      "Control insect vectors",
+      "Sterilize tools between plants",
+      "Remove infected plants immediately",
+      "Use resistant varieties",
+      "Install physical barriers"
+    ],
+    "environmental_conditions": {
+      "favorable_temp": "20-30°C",
+      "favorable_humidity": "Variable",
+      "favorable_conditions": "High insect activity"
+    }
+  },
+  "Downy Mildew": {
+    "description": "Fungal-like disease causing yellow patches on leaves with fuzzy growth underneath. Thrives in cool, wet conditions.",
+    "symptoms": [
+      "Yellow patches on upper leaf surface",
+      "Fuzzy gray-white growth on leaf undersides",
+      "Leaf curling and distortion",
+      "Premature leaf drop"
+    ],
+    "causes": [
+      "Cool, wet weather",
+      "High humidity",
+      "Poor air circulation",
+      "Water on leaf surfaces"
+    ],
+    "organic": [
+      {
+        "name": "Copper Fungicide",
+        "active_ingredient": "Copper compounds",
+        "method": "Apply according to label directions",
+        "application": "Spray during dry periods",
+        "frequency": "Every 7-10 days",
+        "effectiveness": "80%",
+        "cost_per_acre": 1200
+      }
+    ],
+    "chemical": [
+      {
+        "name": "Metalaxyl",
+        "active_ingredient": "Metalaxyl 35% WS",
+        "dosage": "2 g/L water",
+        "application": "Apply preventively or at first symptoms",
+        "frequency": "Every 10-14 days",
+        "safety_period": "14 days before harvest",
+        "effectiveness": "90%",
+        "cost_per_acre": 2500
+      }
+    ],
+    "prevention": [
+      "Improve air circulation",
+      "Avoid overhead watering",
+      "Space plants properly",
+      "Remove infected debris",
+      "Use resistant varieties"
+    ],
+    "environmental_conditions": {
+      "favorable_temp": "10-20°C",
+      "favorable_humidity": ">85%",
+      "favorable_conditions": "Cool, wet nights"
+    }
+  },
+  "Anthracnose": {
+    "description": "Fungal disease causing dark, sunken lesions on fruits and leaves. Common in warm, humid conditions.",
+    "symptoms": [
+      "Dark, sunken lesions on fruits",
+      "Circular spots on leaves",
+      "Pink or orange spore masses",
+      "Fruit rot and drop"
+    ],
+    "causes": [
+      "Warm, humid weather",
+      "Water splash",
+      "Wounded plant tissue",
+      "Overhead irrigation"
+    ],
+    "organic": [
+      {
+        "name": "Copper Hydroxide",
+        "active_ingredient": "Copper hydroxide",
+        "method": "Mix according to manufacturer instructions",
+        "application": "Apply during dry weather",
+        "frequency": "Every 10-14 days",
+        "effectiveness": "75%",
+        "cost_per_acre": 1000
+      }
+    ],
+    "chemical": [
+      {
+        "name": "Azoxystrobin",
+        "active_ingredient": "Azoxystrobin 23% SC",
+        "dosage": "1 ml/L water",
+        "application": "Apply at fruit set and continue",
+        "frequency": "Every 14-21 days",
+        "safety_period": "14 days before harvest",
+        "effectiveness": "88%",
+        "cost_per_acre": 3000
+      }
+    ],
+    "prevention": [
+      "Remove infected fruits and debris",
+      "Avoid overhead watering",
+      "Ensure good air circulation",
+      "Harvest fruits at proper maturity",
+      "Practice crop rotation"
+    ],
+    "environmental_conditions": {
+      "favorable_temp": "25-30°C",
+      "favorable_humidity": ">80%",
+      "favorable_conditions": "Wet conditions with warm temperature"
+    }
+  },
+  "Root Rot": {
+    "description": "Fungal or bacterial infection affecting root system. Causes wilting and eventual plant death.",
+    "symptoms": [
+      "Wilting despite adequate moisture",
+      "Yellowing leaves",
+      "Stunted growth",
+      "Dark, mushy roots"
+    ],
+    "causes": [
+      "Waterlogged soil",
+      "Poor drainage",
+      "Soil-borne pathogens",
+      "Overwatering"
+    ],
+    "organic": [
+      {
+        "name": "Trichoderma",
+        "active_ingredient": "Trichoderma viride",
+        "method": "Apply to soil or as seed treatment",
+        "application": "Mix with soil or water",
+        "frequency": "At planting and monthly",
+        "effectiveness": "70%",
+        "cost_per_acre": 1500
+      }
+    ],
+    "chemical": [
+      {
+        "name": "Carbendazim",
+        "active_ingredient": "Carbendazim 50% WP",
+        "dosage": "2 g/L water",
+        "application": "Soil drench around affected plants",
+        "frequency": "Every 15-20 days",
+        "safety_period": "21 days before harvest",
+        "effectiveness": "85%",
+        "cost_per_acre": 2000
+      }
+    ],
+    "prevention": [
+      "Improve soil drainage",
+      "Avoid overwatering",
+      "Use raised beds",
+      "Practice crop rotation",
+      "Use disease-free planting material"
+    ],
+    "environmental_conditions": {
+      "favorable_temp": "20-30°C",
+      "favorable_humidity": ">90%",
+      "favorable_conditions": "Waterlogged, poorly drained soil"
+    }
+  },
+  "Wilt": {
+    "description": "Vascular disease causing plant wilting due to blocked water transport. Can be fungal, bacterial, or viral.",
+    "symptoms": [
+      "Sudden or gradual wilting",
+      "Yellow or brown leaves",
+      "Vascular discoloration",
+      "Plant death"
+    ],
+    "causes": [
+      "Vascular pathogens",
+      "Water stress",
+      "Root damage",
+      "Soil-borne fungi"
+    ],
+    "organic": [
+      {
+        "name": "Biological Control",
+        "active_ingredient": "Pseudomonas fluorescens",
+        "method": "Apply as soil treatment",
+        "application": "Mix with irrigation water",
+        "frequency": "Monthly applications",
+        "effectiveness": "65%",
+        "cost_per_acre": 2000
+      }
+    ],
+    "chemical": [
+      {
+        "name": "Benomyl",
+        "active_ingredient": "Benomyl 50% WP",
+        "dosage": "2 g/L water",
+        "application": "Soil drench and foliar spray",
+        "frequency": "Every 15-20 days",
+        "safety_period": "28 days before harvest",
+        "effectiveness": "80%",
+        "cost_per_acre": 2500
+      }
+    ],
+    "prevention": [
+      "Use resistant varieties",
+      "Practice crop rotation",
+      "Improve soil health",
+      "Avoid water stress",
+      "Remove infected plants"
+    ],
+    "environmental_conditions": {
+      "favorable_temp": "Variable",
+      "favorable_humidity": "Variable",
+      "favorable_conditions": "Stressed plants and contaminated soil"
+    }
+  },
+  "Black Rot": {
+    "description": "Bacterial disease causing black, V-shaped lesions on leaves. Affects cruciferous crops primarily.",
+    "symptoms": [
+      "V-shaped yellow lesions from leaf margins",
+      "Black veins in affected areas",
+      "Leaf drop",
+      "Head rot in cabbage family"
+    ],
+    "causes": [
+      "Bacterial infection",
+      "Warm, humid weather",
+      "Water splash",
+      "Contaminated seeds"
+    ],
+    "organic": [
+      {
+        "name": "Copper Sulfate",
+        "active_ingredient": "Copper sulfate",
+        "method": "Spray solution on plants",
+        "application": "Apply during dry periods",
+        "frequency": "Every 7-10 days",
+        "effectiveness": "75%",
+        "cost_per_acre": 800
+      }
+    ],
+    "chemical": [
+      {
+        "name": "Streptocycline",
+        "active_ingredient": "Streptomycin + Tetracycline",
+        "dosage": "0.5 g/L water",
+        "application": "Spray at first sign of disease",
+        "frequency": "Every 10 days",
+        "safety_period": "14 days before harvest",
+        "effectiveness": "85%",
+        "cost_per_acre": 1800
+      }
+    ],
+    "prevention": [
+      "Use certified disease-free seeds",
+      "Practice 3-year crop rotation",
+      "Remove crop debris",
+      "Avoid overhead irrigation",
+      "Control cruciferous weeds"
+    ],
+    "environmental_conditions": {
+      "favorable_temp": "20-30°C",
+      "favorable_humidity": ">80%",
+      "favorable_conditions": "Warm, wet weather"
+    }
+  }
+}

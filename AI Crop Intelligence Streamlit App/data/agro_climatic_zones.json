@@ -1,0 +1,174 @@
+{
+  "zones": [
+    {
+      "name": "Arid",
+      "description": "Hot and dry regions with low rainfall, high evaporation rates",
+      "rainfall_range": [100, 500],
+      "temperature_range": [25, 45],
+      "soil_types": ["Sandy", "Desert", "Loamy Sand"],
+      "suitable_crops": [
+        "Pearl Millet", "Sorghum", "Cluster Bean", "Moth Bean", "Guar",
+        "Castor", "Cotton", "Groundnut", "Sesame", "Cumin"
+      ],
+      "irrigation_requirements": "High",
+      "risk_factors": ["Drought", "Heat Stress", "Water Scarcity"],
+      "states": ["Rajasthan", "Gujarat", "Haryana", "Punjab"]
+    },
+    {
+      "name": "Semi-Arid",
+      "description": "Moderate rainfall regions with distinct dry seasons",
+      "rainfall_range": [500, 1000],
+      "temperature_range": [20, 40],
+      "soil_types": ["Black Cotton", "Red Laterite", "Sandy Loam", "Loamy"],
+      "suitable_crops": [
+        "Sorghum", "Pearl Millet", "Pigeon Pea", "Chickpea", "Groundnut",
+        "Sunflower", "Cotton", "Soybean", "Maize", "Wheat"
+      ],
+      "irrigation_requirements": "Medium",
+      "risk_factors": ["Erratic Rainfall", "Drought", "Soil Erosion"],
+      "states": ["Maharashtra", "Karnataka", "Telangana", "Tamil Nadu", "Madhya Pradesh"]
+    },
+    {
+      "name": "Sub-humid",
+      "description": "Moderate to high rainfall with good moisture availability",
+      "rainfall_range": [1000, 1500],
+      "temperature_range": [18, 35],
+      "soil_types": ["Alluvial", "Black Cotton", "Red", "Laterite"],
+      "suitable_crops": [
+        "Rice", "Wheat", "Maize", "Sugarcane", "Pulses", "Oilseeds",
+        "Vegetables", "Fruits", "Soybean", "Mustard"
+      ],
+      "irrigation_requirements": "Moderate",
+      "risk_factors": ["Waterlogging", "Floods", "Pest Outbreaks"],
+      "states": ["Uttar Pradesh", "Bihar", "West Bengal", "Odisha", "Chhattisgarh"]
+    },
+    {
+      "name": "Humid",
+      "description": "High rainfall regions with high humidity",
+      "rainfall_range": [1500, 3000],
+      "temperature_range": [20, 35],
+      "soil_types": ["Laterite", "Red", "Alluvial", "Peaty"],
+      "suitable_crops": [
+        "Rice", "Coconut", "Rubber", "Spices", "Tea", "Coffee",
+        "Cashew", "Banana", "Pineapple", "Black Pepper"
+      ],
+      "irrigation_requirements": "Low",
+      "risk_factors": ["Excessive Rainfall", "Fungal Diseases", "Soil Leaching"],
+      "states": ["Kerala", "Coastal Karnataka", "Goa", "North-East States"]
+    },
+    {
+      "name": "Coastal",
+      "description": "Regions along coastlines with saline influences",
+      "rainfall_range": [1000, 3000],
+      "temperature_range": [22, 38],
+      "soil_types": ["Alluvial", "Sandy", "Saline", "Clay"],
+      "suitable_crops": [
+        "Coconut", "Cashew", "Mango", "Banana", "Rice", "Pulses",
+        "Vegetables", "Spices", "Oil Palm", "Fisheries"
+      ],
+      "irrigation_requirements": "Medium",
+      "risk_factors": ["Cyclones", "Salinity", "Coastal Erosion"],
+      "states": ["Andhra Pradesh", "Tamil Nadu", "Odisha", "West Bengal", "Goa"]
+    },
+    {
+      "name": "Hill Zone",
+      "description": "Mountainous regions with cool climate and terraced farming",
+      "rainfall_range": [1000, 4000],
+      "temperature_range": [5, 25],
+      "soil_types": ["Mountain", "Forest", "Loamy", "Sandy Loam"],
+      "suitable_crops": [
+        "Apple", "Pear", "Peach", "Plum", "Cherry", "Walnut",
+        "Potato", "Ginger", "Turmeric", "Tea", "Coffee", "Spices"
+      ],
+      "irrigation_requirements": "Low to Medium",
+      "risk_factors": ["Landslides", "Frost", "Hailstorms", "Soil Erosion"],
+      "states": ["Himachal Pradesh", "Uttarakhand", "Jammu & Kashmir", "North-East States"]
+    }
+  ],
+  "crop_suitability": {
+    "Wheat": {
+      "best_zones": ["Sub-humid", "Semi-Arid"],
+      "optimal_temperature": [15, 25],
+      "optimal_rainfall": [400, 800],
+      "soil_preference": ["Alluvial", "Black Cotton", "Loamy"],
+      "growing_season": "Rabi"
+    },
+    "Rice": {
+      "best_zones": ["Sub-humid", "Humid", "Coastal"],
+      "optimal_temperature": [20, 35],
+      "optimal_rainfall": [1000, 2000],
+      "soil_preference": ["Alluvial", "Clay"],
+      "growing_season": "Kharif"
+    },
+    "Cotton": {
+      "best_zones": ["Semi-Arid", "Arid"],
+      "optimal_temperature": [25, 35],
+      "optimal_rainfall": [600, 1200],
+      "soil_preference": ["Black Cotton", "Alluvial"],
+      "growing_season": "Kharif"
+    },
+    "Sugarcane": {
+      "best_zones": ["Sub-humid", "Semi-Arid"],
+      "optimal_temperature": [20, 35],
+      "optimal_rainfall": [1000, 1500],
+      "soil_preference": ["Alluvial", "Black Cotton"],
+      "growing_season": "Annual"
+    },
+    "Maize": {
+      "best_zones": ["Sub-humid", "Semi-Arid"],
+      "optimal_temperature": [18, 32],
+      "optimal_rainfall": [600, 1200],
+      "soil_preference": ["Loamy", "Sandy Loam"],
+      "growing_season": "Kharif"
+    },
+    "Soybean": {
+      "best_zones": ["Sub-humid", "Semi-Arid"],
+      "optimal_temperature": [20, 30],
+      "optimal_rainfall": [600, 1000],
+      "soil_preference": ["Black Cotton", "Red Laterite"],
+      "growing_season": "Kharif"
+    },
+    "Groundnut": {
+      "best_zones": ["Semi-Arid", "Arid"],
+      "optimal_temperature": [25, 35],
+      "optimal_rainfall": [500, 1000],
+      "soil_preference": ["Sandy Loam", "Loamy"],
+      "growing_season": "Kharif"
+    },
+    "Pulses": {
+      "best_zones": ["Semi-Arid", "Sub-humid"],
+      "optimal_temperature": [20, 30],
+      "optimal_rainfall": [400, 800],
+      "soil_preference": ["Loamy", "Sandy Loam"],
+      "growing_season": "Rabi"
+    },
+    "Oilseeds": {
+      "best_zones": ["Semi-Arid", "Sub-humid"],
+      "optimal_temperature": [20, 30],
+      "optimal_rainfall": [500, 1000],
+      "soil_preference": ["Loamy", "Sandy Loam"],
+      "growing_season": "Rabi"
+    },
+    "Vegetables": {
+      "best_zones": ["Sub-humid", "Humid", "Coastal"],
+      "optimal_temperature": [18, 30],
+      "optimal_rainfall": [400, 800],
+      "soil_preference": ["Loamy", "Sandy"],
+      "growing_season": "All Seasons"
+    },
+    "Fruits": {
+      "best_zones": ["Hill Zone", "Sub-humid", "Humid"],
+      "optimal_temperature": [15, 30],
+      "optimal_rainfall": [800, 1500],
+      "soil_preference": ["Loamy", "Sandy Loam"],
+      "growing_season": "Perennial"
+    },
+    "Spices": {
+      "best_zones": ["Humid", "Hill Zone", "Coastal"],
+      "optimal_temperature": [20, 30],
+      "optimal_rainfall": [1500, 2500],
+      "soil_preference": ["Laterite", "Red", "Alluvial"],
+      "growing_season": "Perennial"
+    }
+  }
+}

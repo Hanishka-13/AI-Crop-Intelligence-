@@ -1,0 +1,467 @@
+{
+  "states": [
+    {
+      "name": "Andhra Pradesh",
+      "code": "AP",
+      "capital": "Amaravati",
+      "districts": [
+        "Anantapur", "Chittoor", "East Godavari", "Guntur", "Krishna", 
+        "Kurnool", "Nellore", "Prakasam", "Srikakulam", "Visakhapatnam", 
+        "Vizianagaram", "West Godavari", "YSR Kadapa"
+      ],
+      "agro_climatic_zone": "Coastal",
+      "latitude": 15.9129,
+      "longitude": 79.7400,
+      "avg_rainfall": 940,
+      "avg_temperature": 28.5
+    },
+    {
+      "name": "Arunachal Pradesh",
+      "code": "AR",
+      "capital": "Itanagar",
+      "districts": [
+        "Tawang", "West Kameng", "East Kameng", "Papum Pare", "Kurung Kumey",
+        "Kra Daadi", "Lower Subansiri", "Upper Subansiri", "West Siang",
+        "East Siang", "Siang", "Upper Siang", "Lower Siang", "Lower Dibang Valley",
+        "Dibang Valley", "Anjaw", "Lohit", "Namsai", "Changlang", "Tirap",
+        "Longding"
+      ],
+      "agro_climatic_zone": "Hill Zone",
+      "latitude": 27.1004,
+      "longitude": 93.6167,
+      "avg_rainfall": 3000,
+      "avg_temperature": 18.5
+    },
+    {
+      "name": "Assam",
+      "code": "AS",
+      "capital": "Dispur",
+      "districts": [
+        "Baksa", "Barpeta", "Biswanath", "Bongaigaon", "Cachar", "Charaideo",
+        "Chirang", "Darrang", "Dhemaji", "Dhubri", "Dibrugarh", "Goalpara",
+        "Golaghat", "Hailakandi", "Hojai", "Jorhat", "Kamrup", "Kamrup Metropolitan",
+        "Karbi Anglong", "Karimganj", "Kokrajhar", "Lakhimpur", "Majuli", "Morigaon",
+        "Nagaon", "Nalbari", "Sivasagar", "Sonitpur", "South Salmara-Mankachar",
+        "Tinsukia", "Udalguri", "West Karbi Anglong"
+      ],
+      "agro_climatic_zone": "Sub-humid",
+      "latitude": 26.2006,
+      "longitude": 92.9376,
+      "avg_rainfall": 1800,
+      "avg_temperature": 24.5
+    },
+    {
+      "name": "Bihar",
+      "code": "BR",
+      "capital": "Patna",
+      "districts": [
+        "Araria", "Arwal", "Aurangabad", "Banka", "Begusarai", "Bhagalpur",
+        "Bhojpur", "Buxar", "Darbhanga", "East Champaran", "Gaya", "Gopalganj",
+        "Jamui", "Jehanabad", "Kaimur", "Katihar", "Khagaria", "Kishanganj",
+        "Lakhisarai", "Madhepura", "Madhubani", "Munger", "Muzaffarpur", "Nalanda",
+        "Nawada", "Patna", "Purnia", "Rohtas", "Saharsa", "Samastipur", "Saran",
+        "Sheikhpura", "Sheohar", "Sitamarhi", "Siwan", "Supaul", "Vaishali",
+        "West Champaran"
+      ],
+      "agro_climatic_zone": "Sub-humid",
+      "latitude": 25.0961,
+      "longitude": 85.3131,
+      "avg_rainfall": 1200,
+      "avg_temperature": 26.0
+    },
+    {
+      "name": "Chhattisgarh",
+      "code": "CG",
+      "capital": "Raipur",
+      "districts": [
+        "Balod", "Baloda Bazar", "Balrampur", "Bastar", "Bemetara", "Bijapur",
+        "Bilaspur", "Dantewada", "Dhamtari", "Durg", "Gariaband", "Janjgir-Champa",
+        "Jashpur", "Kabirdham", "Kanker", "Kondagaon", "Korba", "Korea", "Mahasamund",
+        "Mungeli", "Narayanpur", "Raigarh", "Raipur", "Rajnandgaon", "Sukma",
+        "Surajpur", "Surguja"
+      ],
+      "agro_climatic_zone": "Sub-humid",
+      "latitude": 21.2787,
+      "longitude": 81.8661,
+      "avg_rainfall": 1300,
+      "avg_temperature": 26.5
+    },
+    {
+      "name": "Goa",
+      "code": "GA",
+      "capital": "Panaji",
+      "districts": [
+        "North Goa", "South Goa"
+      ],
+      "agro_climatic_zone": "Coastal",
+      "latitude": 15.2993,
+      "longitude": 74.1240,
+      "avg_rainfall": 3000,
+      "avg_temperature": 27.0
+    },
+    {
+      "name": "Gujarat",
+      "code": "GJ",
+      "capital": "Gandhinagar",
+      "districts": [
+        "Ahmedabad", "Amreli", "Anand", "Aravalli", "Banaskantha", "Bharuch",
+        "Bhavnagar", "Botad", "Chhota Udaipur", "Dahod", "Dang", "Devbhoomi Dwarka",
+        "Gandhinagar", "Gir Somnath", "Jamnagar", "Junagadh", "Kheda", "Kutch",
+        "Mahisagar", "Mehsana", "Morbi", "Narmada", "Navsari", "Panchmahal",
+        "Patan", "Porbandar", "Rajkot", "Sabarkantha", "Surat", "Surendranagar",
+        "Tapi", "Vadodara", "Valsad"
+      ],
+      "agro_climatic_zone": "Semi-Arid",
+      "latitude": 22.2587,
+      "longitude": 71.1924,
+      "avg_rainfall": 800,
+      "avg_temperature": 27.5
+    },
+    {
+      "name": "Haryana",
+      "code": "HR",
+      "capital": "Chandigarh",
+      "districts": [
+        "Ambala", "Bhiwani", "Charkhi Dadri", "Faridabad", "Fatehabad", "Gurgaon",
+        "Hisar", "Jhajjar", "Jind", "Kaithal", "Karnal", "Kurukshetra", "Mahendragarh",
+        "Mewat", "Palwal", "Panchkula", "Panipat", "Rewari", "Rohtak", "Sirsa",
+        "Sonipat", "Yamunanagar"
+      ],
+      "agro_climatic_zone": "Semi-Arid",
+      "latitude": 29.0588,
+      "longitude": 76.0856,
+      "avg_rainfall": 600,
+      "avg_temperature": 25.0
+    },
+    {
+      "name": "Himachal Pradesh",
+      "code": "HP",
+      "capital": "Shimla",
+      "districts": [
+        "Bilaspur", "Chamba", "Hamirpur", "Kangra", "Kinnaur", "Kullu", "Lahaul & Spiti",
+        "Mandi", "Shimla", "Sirmaur", "Solan", "Una"
+      ],
+      "agro_climatic_zone": "Hill Zone",
+      "latitude": 31.1048,
+      "longitude": 77.1734,
+      "avg_rainfall": 1500,
+      "avg_temperature": 18.0
+    },
+    {
+      "name": "Jharkhand",
+      "code": "JH",
+      "capital": "Ranchi",
+      "districts": [
+        "Bokaro", "Chatra", "Deoghar", "Dhanbad", "Dumka", "East Singhbhum",
+        "Garhwa", "Giridih", "Godda", "Gumla", "Hazaribagh", "Jamtara", "Khunti",
+        "Koderma", "Latehar", "Lohardaga", "Pakur", "Palamu", "Ramgarh", "Ranchi",
+        "Sahibganj", "Seraikela Kharsawan", "Simdega", "West Singhbhum"
+      ],
+      "agro_climatic_zone": "Sub-humid",
+      "latitude": 23.6102,
+      "longitude": 85.2799,
+      "avg_rainfall": 1400,
+      "avg_temperature": 25.5
+    },
+    {
+      "name": "Karnataka",
+      "code": "KA",
+      "capital": "Bengaluru",
+      "districts": [
+        "Bagalkot", "Ballari", "Belagavi", "Bengaluru Rural", "Bengaluru Urban",
+        "Bidar", "Chamarajanagar", "Chikballapur", "Chikkamagaluru", "Chitradurga",
+        "Dakshina Kannada", "Davanagere", "Dharwad", "Gadag", "Hassan", "Haveri",
+        "Kalaburagi", "Kodagu", "Kolar", "Koppal", "Mandya", "Mysuru", "Raichur",
+        "Ramanagara", "Shivamogga", "Tumakuru", "Udupi", "Uttara Kannada", "Vijayapura",
+        "Yadgir"
+      ],
+      "agro_climatic_zone": "Semi-Arid",
+      "latitude": 15.3173,
+      "longitude": 75.7139,
+      "avg_rainfall": 1200,
+      "avg_temperature": 26.0
+    },
+    {
+      "name": "Kerala",
+      "code": "KL",
+      "capital": "Thiruvananthapuram",
+      "districts": [
+        "Alappuzha", "Ernakulam", "Idukki", "Kannur", "Kasaragod", "Kollam",
+        "Kottayam", "Kozhikode", "Malappuram", "Palakkad", "Pathanamthitta",
+        "Thiruvananthapuram", "Thrissur", "Wayanad"
+      ],
+      "agro_climatic_zone": "Humid",
+      "latitude": 10.8505,
+      "longitude": 76.2711,
+      "avg_rainfall": 3000,
+      "avg_temperature": 27.5
+    },
+    {
+      "name": "Madhya Pradesh",
+      "code": "MP",
+      "capital": "Bhopal",
+      "districts": [
+        "Agar Malwa", "Alirajpur", "Anuppur", "Ashoknagar", "Balaghat", "Barwani",
+        "Betul", "Bhind", "Bhopal", "Burhanpur", "Chhatarpur", "Chhindwara",
+        "Damoh", "Datia", "Dewas", "Dhar", "Dindori", "Guna", "Gwalior", "Harda",
+        "Hoshangabad", "Indore", "Jabalpur", "Jhabua", "Katni", "Khandwa", "Khargone",
+        "Mandla", "Mandsaur", "Morena", "Narsinghpur", "Neemuch", "Panna", "Raisen",
+        "Rajgarh", "Ratlam", "Rewa", "Sagar", "Satna", "Sehore", "Seoni", "Shahdol",
+        "Shajapur", "Sheopur", "Shivpuri", "Sidhi", "Singrauli", "Tikamgarh", "Ujjain",
+        "Umaria", "Vidisha"
+      ],
+      "agro_climatic_zone": "Sub-humid",
+      "latitude": 22.9734,
+      "longitude": 78.6569,
+      "avg_rainfall": 1000,
+      "avg_temperature": 26.5
+    },
+    {
+      "name": "Maharashtra",
+      "code": "MH",
+      "capital": "Mumbai",
+      "districts": [
+        "Ahmednagar", "Akola", "Amravati", "Aurangabad", "Beed", "Bhandara",
+        "Buldhana", "Chandrapur", "Dhule", "Gadchiroli", "Gondia", "Hingoli",
+        "Jalgaon", "Jalna", "Kolhapur", "Latur", "Mumbai City", "Mumbai Suburban",
+        "Nagpur", "Nanded", "Nandurbar", "Nashik", "Osmanabad", "Palghar",
+        "Parbhani", "Pune", "Raigad", "Ratnagiri", "Sangli", "Satara", "Sindhudurg",
+        "Solapur", "Thane", "Wardha", "Washim", "Yavatmal"
+      ],
+      "agro_climatic_zone": "Semi-Arid",
+      "latitude": 19.7515,
+      "longitude": 75.7139,
+      "avg_rainfall": 900,
+      "avg_temperature": 27.0
+    },
+    {
+      "name": "Manipur",
+      "code": "MN",
+      "capital": "Imphal",
+      "districts": [
+        "Bishnupur", "Chandel", "Churachandpur", "Imphal East", "Imphal West",
+        "Jiribam", "Kakching", "Kamjong", "Kangpokpi", "Noney", "Pherzawl",
+        "Senapati", "Tamenglong", "Tengnoupal", "Thoubal", "Ukhrul"
+      ],
+      "agro_climatic_zone": "Hill Zone",
+      "latitude": 24.6637,
+      "longitude": 93.9063,
+      "avg_rainfall": 2000,
+      "avg_temperature": 22.0
+    },
+    {
+      "name": "Meghalaya",
+      "code": "ML",
+      "capital": "Shillong",
+      "districts": [
+        "East Garo Hills", "East Jaintia Hills", "East Khasi Hills", "North Garo Hills",
+        "Ri Bhoi", "South Garo Hills", "South West Garo Hills", "South West Khasi Hills",
+        "West Garo Hills", "West Jaintia Hills", "West Khasi Hills"
+      ],
+      "agro_climatic_zone": "Hill Zone",
+      "latitude": 25.4670,
+      "longitude": 91.3662,
+      "avg_rainfall": 2500,
+      "avg_temperature": 20.5
+    },
+    {
+      "name": "Mizoram",
+      "code": "MZ",
+      "capital": "Aizawl",
+      "districts": [
+        "Aizawl", "Champhai", "Hnahthial", "Khawzawl", "Kolasib", "Lawngtlai",
+        "Lunglei", "Mamit", "Saiha", "Saitual", "Serchhip"
+      ],
+      "agro_climatic_zone": "Hill Zone",
+      "latitude": 23.1645,
+      "longitude": 92.9376,
+      "avg_rainfall": 2500,
+      "avg_temperature": 21.0
+    },
+    {
+      "name": "Nagaland",
+      "code": "NL",
+      "capital": "Kohima",
+      "districts": [
+        "Dimapur", "Kiphire", "Kohima", "Longleng", "Mokokchung", "Mon",
+        "Peren", "Phek", "Tuensang", "Wokha", "Zunheboto"
+      ],
+      "agro_climatic_zone": "Hill Zone",
+      "latitude": 26.1584,
+      "longitude": 94.5624,
+      "avg_rainfall": 2000,
+      "avg_temperature": 21.5
+    },
+    {
+      "name": "Odisha",
+      "code": "OD",
+      "capital": "Bhubaneswar",
+      "districts": [
+        "Angul", "Balangir", "Balasore", "Bargarh", "Bhadrak", "Boudh",
+        "Cuttack", "Deogarh", "Dhenkanal", "Gajapati", "Ganjam", "Jagatsinghapur",
+        "Jajpur", "Jharsuguda", "Kalahandi", "Kandhamal", "Kendrapara", "Kendujhar",
+        "Khordha", "Koraput", "Malkangiri", "Mayurbhanj", "Nabarangpur", "Nayagarh",
+        "Nuapada", "Puri", "Rayagada", "Sambalpur", "Subarnapur", "Sundargarh"
+      ],
+      "agro_climatic_zone": "Coastal",
+      "latitude": 20.9517,
+      "longitude": 85.0985,
+      "avg_rainfall": 1500,
+      "avg_temperature": 27.0
+    },
+    {
+      "name": "Punjab",
+      "code": "PB",
+      "capital": "Chandigarh",
+      "districts": [
+        "Amritsar", "Barnala", "Bathinda", "Faridkot", "Fatehgarh Sahib", "Fazilka",
+        "Ferozepur", "Gurdaspur", "Hoshiarpur", "Jalandhar", "Kapurthala", "Ludhiana",
+        "Mansa", "Moga", "Muktsar", "Nawanshahr", "Pathankot", "Patiala", "Rupnagar",
+        "Sahibzada Ajit Singh Nagar", "Sangrur", "Tarn Taran"
+      ],
+      "agro_climatic_zone": "Semi-Arid",
+      "latitude": 31.1471,
+      "longitude": 75.3412,
+      "avg_rainfall": 700,
+      "avg_temperature": 24.0
+    },
+    {
+      "name": "Rajasthan",
+      "code": "RJ",
+      "capital": "Jaipur",
+      "districts": [
+        "Ajmer", "Alwar", "Banswara", "Baran", "Barmer", "Bharatpur", "Bhilwara",
+        "Bikaner", "Bundi", "Chittorgarh", "Churu", "Dausa", "Dholpur", "Dungarpur",
+        "Hanumangarh", "Jaipur", "Jaisalmer", "Jalore", "Jhalawar", "Jhunjhunu",
+        "Jodhpur", "Karauli", "Kota", "Nagaur", "Pali", "Pratapgarh", "Rajsamand",
+        "Sawai Madhopur", "Sikar", "Sirohi", "Sri Ganganagar", "Tonk", "Udaipur"
+      ],
+      "agro_climatic_zone": "Arid",
+      "latitude": 27.0238,
+      "longitude": 74.2179,
+      "avg_rainfall": 500,
+      "avg_temperature": 28.0
+    },
+    {
+      "name": "Sikkim",
+      "code": "SK",
+      "capital": "Gangtok",
+      "districts": [
+        "East Sikkim", "North Sikkim", "South Sikkim", "West Sikkim"
+      ],
+      "agro_climatic_zone": "Hill Zone",
+      "latitude": 27.5330,
+      "longitude": 88.5122,
+      "avg_rainfall": 2500,
+      "avg_temperature": 18.0
+    },
+    {
+      "name": "Tamil Nadu",
+      "code": "TN",
+      "capital": "Chennai",
+      "districts": [
+        "Ariyalur", "Chennai", "Coimbatore", "Cuddalore", "Dharmapuri", "Dindigul",
+        "Erode", "Kanchipuram", "Kanyakumari", "Karur", "Krishnagiri", "Madurai",
+        "Nagapattinam", "Namakkal", "Nilgiris", "Perambalur", "Pudukkottai", "Ramanathapuram",
+        "Salem", "Sivaganga", "Thanjavur", "Theni", "Thoothukudi", "Tiruchirappalli",
+        "Tirunelveli", "Tirupathur", "Tiruppur", "Tiruvallur", "Tiruvannamalai",
+        "Tiruvarur", "Vellore", "Viluppuram", "Virudhunagar"
+      ],
+      "agro_climatic_zone": "Semi-Arid",
+      "latitude": 11.1271,
+      "longitude": 78.6569,
+      "avg_rainfall": 1000,
+      "avg_temperature": 28.5
+    },
+    {
+      "name": "Telangana",
+      "code": "TS",
+      "capital": "Hyderabad",
+      "districts": [
+        "Adilabad", "Bhadradri Kothagudem", "Hyderabad", "Jagtial", "Jangaon",
+        "Jayashankar Bhupalapally", "Jogulamba Gadwal", "Kamareddy", "Karimnagar",
+        "Khammam", "Komaram Bheem", "Mahabubabad", "Mahabubnagar", "Mancherial",
+        "Medak", "Medchal–Malkajgiri", "Mulugu", "Nagarkurnool", "Nalgonda",
+        "Narayanpet", "Nirmal", "Nizamabad", "Peddapalli", "Rajanna Sircilla",
+        "Rangareddy", "Sangareddy", "Siddipet", "Suryapet", "Vikarabad", "Wanaparthy",
+        "Warangal Rural", "Warangal Urban", "Yadadri Bhuvanagiri"
+      ],
+      "agro_climatic_zone": "Semi-Arid",
+      "latitude": 18.1124,
+      "longitude": 79.0193,
+      "avg_rainfall": 900,
+      "avg_temperature": 28.0
+    },
+    {
+      "name": "Tripura",
+      "code": "TR",
+      "capital": "Agartala",
+      "districts": [
+        "Dhalai", "Gomati", "Khowai", "North Tripura", "Sepahijala", "South Tripura",
+        "Unakoti", "West Tripura"
+      ],
+      "agro_climatic_zone": "Sub-humid",
+      "latitude": 23.9408,
+      "longitude": 91.9882,
+      "avg_rainfall": 2200,
+      "avg_temperature": 24.5
+    },
+    {
+      "name": "Uttar Pradesh",
+      "code": "UP",
+      "capital": "Lucknow",
+      "districts": [
+        "Agra", "Aligarh", "Allahabad", "Ambedkar Nagar", "Amethi", "Amroha",
+        "Auraiya", "Azamgarh", "Baghpat", "Bahraich", "Ballia", "Balrampur",
+        "Banda", "Barabanki", "Bareilly", "Basti", "Bhadohi", "Bijnor", "Budaun",
+        "Bulandshahr", "Chandauli", "Chitrakoot", "Deoria", "Etah", "Etawah",
+        "Faizabad", "Farrukhabad", "Fatehpur", "Firozabad", "Gautam Buddha Nagar",
+        "Ghaziabad", "Ghazipur", "Gonda", "Gorakhpur", "Hamirpur", "Hapur",
+        "Hardoi", "Hathras", "Jalaun", "Jaunpur", "Jhansi", "Kannauj", "Kanpur Dehat",
+        "Kanpur Nagar", "Kaushambi", "Kheri", "Kushinagar", "Lalitpur", "Lucknow",
+        "Maharajganj", "Mahoba", "Mainpuri", "Mathura", "Mau", "Meerut", "Mirzapur",
+        "Moradabad", "Muzaffarnagar", "Pilibhit", "Pratapgarh", "Raebareli", "Rampur",
+        "Saharanpur", "Sambhal", "Sant Kabir Nagar", "Shahjahanpur", "Shamli",
+        "Shravasti", "Siddharthnagar", "Sitapur", "Sonbhadra", "Sultanpur", "Unnao",
+        "Varanasi"
+      ],
+      "agro_climatic_zone": "Sub-humid",
+      "latitude": 26.8467,
+      "longitude": 80.9462,
+      "avg_rainfall": 1000,
+      "avg_temperature": 25.5
+    },
+    {
+      "name": "Uttarakhand",
+      "code": "UK",
+      "capital": "Dehradun",
+      "districts": [
+        "Almora", "Bageshwar", "Chamoli", "Champawat", "Dehradun", "Haridwar",
+        "Nainital", "Pauri Garhwal", "Pithoragarh", "Rudraprayag", "Tehri Garhwal",
+        "Udham Singh Nagar", "Uttarkashi"
+      ],
+      "agro_climatic_zone": "Hill Zone",
+      "latitude": 30.0668,
+      "longitude": 79.0193,
+      "avg_rainfall": 1500,
+      "avg_temperature": 20.0
+    },
+    {
+      "name": "West Bengal",
+      "code": "WB",
+      "capital": "Kolkata",
+      "districts": [
+        "Alipurduar", "Bankura", "Birbhum", "Cooch Behar", "Dakshin Dinajpur",
+        "Darjeeling", "Hooghly", "Howrah", "Jalpaiguri", "Jhargram", "Kalimpong",
+        "Kolkata", "Malda", "Murshidabad", "Nadia", "North 24 Parganas", "Paschim Bardhaman",
+        "Paschim Medinipur", "Purba Bardhaman", "Purba Medinipur", "Purulia",
+        "South 24 Parganas", "Uttar Dinajpur"
+      ],
+      "agro_climatic_zone": "Sub-humid",
+      "latitude": 22.9868,
+      "longitude": 87.8550,
+      "avg_rainfall": 1800,
+      "avg_temperature": 26.0
+    }
+  ]
+}
